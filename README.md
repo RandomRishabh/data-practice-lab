@@ -1,13 +1,13 @@
-# PySpark login streak exercise
+# PySpark login streak practice
 
-This repository contains one PySpark exercise.
+This notebook has three questions using one shared login dataset. Run each question's solution and checker cells in order.
 
 ## Run in Databricks Free Edition
 
 1. Create or sign in to your Databricks Free Edition workspace.
 2. Create a Git folder and clone this repository.
 3. Open `login_streak.ipynb` and run its cells from top to bottom.
-4. Run the setup cell, implement `solve(input_df)`, then run the sample checker.
+4. Run the shared input cell, then work through each question.
 
 The setup cell uses Databricks' existing `spark` session.
 
@@ -26,4 +26,4 @@ The setup cell starts local Spark when no `spark` session exists.
 
 ## Scope
 
-The checker validates only the displayed sample. Consider duplicate logins and date boundaries when reviewing the result.
+The checkers validate the displayed sample. Consider duplicate logins and date boundaries when reviewing the results.
